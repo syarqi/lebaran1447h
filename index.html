@@ -839,7 +839,7 @@
           <p class="gif-card-quote">"${card.quote.substring(0, 80)}..."</p>
           <div style="display:flex;justify-content:space-between;align-items:center">
             <span class="gif-card-author">— Ecal</span>
-            <button class="btn-kirim" onclick="openModal(${i})">💌 Buka</button>
+            <button class="btn-kirim" onclick="openModal(${i})">🌙 Buka</button>
           </div>
         </div>
       `;
@@ -867,13 +867,13 @@
     `;
     document.getElementById('modal-title').textContent = card.title;
     document.getElementById('modal-quote').textContent = '"' + card.quote + '"';
-    document.getElementById('modal-from').textContent = `Untuk ${namaUser}, dengan tulus — Ecal 💛`;
+    document.getElementById('modal-from').textContent = `Untuk ${namaUser}, dengan tulus — Aku 💛`;
     document.getElementById('modal').classList.add('active');
   }
 
   function closeModalBtn() {
     document.getElementById('modal').classList.remove('active');
-    showToast('💌 Semoga ucapan ini menyentuh hatimu!');
+    showToast('🌙 Semoga ucapan ini menyentuh hatimu!');
   }
 
   function closeModal(e) {
